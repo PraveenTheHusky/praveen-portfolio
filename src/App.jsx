@@ -258,6 +258,127 @@ const App = () => {
     setTimeout(() => setCopied(false), 2000);
   };
 
+  const navItems = [
+    { id: 'home', label: 'Overview' },
+    { id: 'resume', label: 'Resume' },
+    { id: 'experience', label: 'Experience' },
+    { id: 'certifications', label: 'Certifications' },
+    { id: 'education', label: 'Education' },
+    { id: 'skills', label: 'Stack' },
+    { id: 'focus', label: 'Initiatives' },
+  ];
+
+  const skills = [
+    {
+      category: "Programming Languages",
+      icon: <Code2 className="w-5 h-5" />,
+      items: ["Python", "PySpark", "SQL", "Scala", "Spark", "Kafka"]
+    },
+    {
+      category: "Infrastructure",
+      icon: <Cloud className="w-5 h-5" />,
+      items: ["Azure", "Databricks", "ADF", "AWS", "Delta Lake", "Snowflake"]
+    },
+    {
+      category: "Storage",
+      icon: <Database className="w-5 h-5" />,
+      items: ["Neo4j", "Cosmos DB", "PostgreSQL", "Synapse", "ADLS Gen2"]
+    },
+    {
+      category: "Operations",
+      icon: <Layers className="w-5 h-5" />,
+      items: ["Docker", "Git", "Jenkins", "Airflow", "dbt", "Unity Catalog"]
+    }
+  ];
+
+  const certifications = [
+    {
+      name: "Microsoft Fabric Analytics Engineer (DP-600)",
+      issuer: "Microsoft",
+      date: "Sep 2024",
+      link: "https://learn.microsoft.com/en-us/users/praveenpandey-0937/credentials/c657fac9ff053837?ref=https%3A%2F%2Fwww.linkedin.com%2F"
+    },
+    {
+      name: "Microsoft Azure AI Fundamentals (AI-900)",
+      issuer: "Microsoft",
+      date: "Jan 2024",
+      link: "https://learn.microsoft.com/en-us/users/praveenpandey-0937/credentials/f5349a559570c8b6?ref=https%3A%2F%2Fwww.linkedin.com%2F"
+    },
+    {
+      name: "Neo4j Certified Professional",
+      issuer: "Neo4j",
+      date: "Aug 2023",
+      link: "https://neo4j.com/developer/credentials/"
+    },
+    {
+      name: "Deep Learning: Image Recognition",
+      issuer: "LinkedIn Learning",
+      date: "Jan 2021",
+      link: "https://www.linkedin.com/learning/paths/deep-learning-image-recognition"
+    },
+    {
+      name: "Deep Learning using PyTorch",
+      issuer: "Jovian",
+      date: "Jul 2020",
+      link: "/joviancertificate.pdf"
+    }
+  ];
+
+  const education = [
+    {
+      degree: "Master of Science",
+      major: "IT Project Management",
+      university: "New England College",
+      location: "Henniker, NH",
+      year: "Expected 2026"
+    },
+    {
+      degree: "Master of Professional Science",
+      major: "Artificial Intelligence",
+      university: "Northeastern University",
+      location: "Boston, MA",
+      year: "2019 — 2021"
+    },
+    {
+      degree: "Bachelor of Technology",
+      major: "Computer Engineering",
+      university: "Mumbai University",
+      location: "India",
+      year: "2015 — 2019"
+    }
+  ];
+
+  const experiences = [
+    {
+      company: "Tata Consultancy Services | Kenvue",
+      role: "Senior Data Engineer",
+      period: "Mar 2022 — Present",
+      location: "Skillman, NJ",
+      description: "Leading the design and operation of cloud-scale distributed data platforms supporting analytics and AI/ML.",
+      techStack: ["Databricks", "SQL", "Azure", "PySpark", "CI/CD", "Git", "Neo4j", "Data Modelling", "ADF", "Data Governance"],
+      bullets: [
+        "Combined ETL pipeline and Databricks architecture into one point",
+        "Merged all performance optimizations (40% latency, 30% efficiency, 25% query improvement) into one point",
+        "Consolidated migrations (Delta Lake + SAP) into one point",
+        "Kept governance as standalone (critical topic)",
+        "Combined POC and CI/CD achievements into one innovation point"
+      ]
+    },
+    {
+      company: "Northeastern University",
+      role: "Research Assistant",
+      period: "Dec 2019 — Dec 2021",
+      location: "Boston, MA",
+      description: "Developed ETL workflows and data processing pipelines for healthcare research datasets.",
+      techStack: ["C#", "Python", "SQL", "Power BI", "Tableau"],
+      bullets: [
+        "Developed ETL workflows for healthcare datasets, accelerating reporting speed by 25%.",
+        "Built Python-based workflows for multi-source time-series data processing.",
+        "Designed SQL queries and BI dashboards (Power BI, Tableau), cutting analysis time by 30%."
+      ]
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-slate-50 text-slate-700 selection:bg-blue-100 selection:text-blue-900 font-sans">
 
